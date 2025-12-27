@@ -1,0 +1,28 @@
+symbols:
+  - SOLUSDC:USDC
+  - ETHUSDC:USDC
+  - BTCUSDC:USDC
+  - AVAXUSDC:USDC
+  - LINKUSDC:USDC
+  - ARBUSDC:USDC
+  - APTUSDC:USDC
+  - OPUSDC:USDC
+  - SEIUSDC:USDC
+  - RNDRUSDC:USDC
+
+raw_data_dir: data
+features_dir: data
+model_dir: models
+predictions_dir: data
+
+algo: lgbm
+test_size: 0.2
+seed: 42
+threshold: 0.6
+adx_window: 14
+
+backtest:
+  sl: 0.005
+  tp: 0.015
+  risk: 0.01
+  init: 1000
